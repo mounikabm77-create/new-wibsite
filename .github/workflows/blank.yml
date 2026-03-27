@@ -1,5 +1,5 @@
 
-ame: Create and Download Artifact
+name: Create and Download Artifact
 
 on:
   push:
